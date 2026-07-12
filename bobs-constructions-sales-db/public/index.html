@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bob's Constructions — Monthly Stats</title>
+  <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+  <link rel="stylesheet" href="/style.css" />
+  <script src="/vendor/chart.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img class="brand-logo" src="/logo.png" alt="Bob's Constructions — Building Australia's Future"
+           onerror="this.onerror=null; this.src='/logo.svg';" />
+      <p class="brand-tagline">Monthly sales &amp; jobs statistics — Australia-wide</p>
+    </div>
+    <div class="month-picker">
+      <label for="month-select">Month</label>
+      <select id="month-select"></select>
+    </div>
+  </header>
+
+  <main>
+    <section class="kpi-grid" id="kpi-grid"></section>
+
+    <section class="panel">
+      <h2>Revenue trend (last 12 months)</h2>
+      <canvas id="trend-chart" height="90"></canvas>
+    </section>
+
+    <div class="two-col">
+      <section class="panel">
+        <h2>Revenue by state</h2>
+        <canvas id="state-chart"></canvas>
+      </section>
+      <section class="panel">
+        <h2>Top-selling items</h2>
+        <canvas id="products-chart"></canvas>
+      </section>
+    </div>
+
+    <section class="panel">
+      <h2>Jobs by type this month</h2>
+      <div class="table-wrap">
+        <table id="jobs-table">
+          <thead>
+            <tr><th>Job type</th><th>Jobs completed</th><th>Revenue (AUD)</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Bob's Constructions — internal statistics demo. All data is synthetic, generated for portfolio purposes.</p>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

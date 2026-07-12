@@ -1,0 +1,14 @@
+{
+  "name": "bobs-constructions-sales-db",
+  "version": "1.0.0",
+  "description": "Monthly sales & construction jobs statistics database and dashboard for Bob's Constructions (Australia-wide).",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "seed": "node db/seed.js",
+    "start": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
