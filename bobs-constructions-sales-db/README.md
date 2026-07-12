@@ -49,9 +49,10 @@ npm start      # serves the API + dashboard at http://localhost:3000
 
 Open `http://localhost:3000` after running `npm start`:
 
-- Animated **Bob's Constructions** emblem in the top-left corner (inline SVG;
-  the crane load swings, the bar chart pops and the accent arc redraws on hover).
-  It's also used as the browser favicon (`public/logo.svg`).
+- **Bob's Constructions** logo in the top-left corner. Drop your own logo in at
+  `public/logo.png` — the header loads it automatically. Until that file exists
+  it falls back to the bundled `public/logo.svg` emblem, so the page never shows
+  a broken image.
 - KPI cards: total revenue, jobs completed, items sold, average job value
 - 12-month revenue trend line chart
 - Revenue by state bar chart

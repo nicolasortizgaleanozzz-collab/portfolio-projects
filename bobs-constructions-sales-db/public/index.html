@@ -11,60 +11,9 @@
 <body>
   <header class="topbar">
     <div class="brand">
-      <span class="logo-emblem" title="Bob's Constructions — Building Australia's Future">
-        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bob's Constructions logo">
-          <defs>
-            <clipPath id="badgeClip"><circle cx="100" cy="100" r="80" /></clipPath>
-          </defs>
-
-          <circle cx="100" cy="100" r="94" fill="none" stroke="var(--logo-navy)" stroke-width="7" />
-          <circle cx="100" cy="100" r="80" fill="none" stroke="var(--logo-navy)" stroke-width="3" />
-
-          <path class="logo-arc" d="M 100 22 A 78 78 0 0 1 172 74" fill="none"
-                stroke="var(--logo-orange)" stroke-width="6" stroke-linecap="round" />
-
-          <g clip-path="url(#badgeClip)">
-            <path class="logo-au" fill="var(--logo-navy)" opacity="0.9" d="
-              M 62 118 C 60 112 66 108 74 108 C 82 106 88 110 96 108
-              C 104 106 112 104 120 108 C 130 106 138 110 140 118
-              C 144 122 140 130 136 132 C 138 140 132 146 126 146
-              C 122 152 114 150 110 154 C 106 160 98 158 96 152
-              C 88 154 82 150 82 144 C 74 146 66 142 66 134
-              C 60 130 60 122 62 118 Z" />
-            <path fill="var(--logo-orange)" d="M 124 106 C 128 100 132 100 133 106
-              C 134 110 130 112 127 112 C 124 112 123 109 124 106 Z" />
-            <g class="logo-bars">
-              <rect x="88" y="128" width="7" height="16" rx="1.5" fill="#ffffff" />
-              <rect x="98" y="120" width="7" height="24" rx="1.5" fill="#ffffff" />
-              <rect x="108" y="112" width="7" height="32" rx="1.5" fill="var(--logo-orange)" />
-            </g>
-          </g>
-
-          <g class="logo-crane" fill="none" stroke="var(--logo-navy)" stroke-width="4"
-             stroke-linecap="round" stroke-linejoin="round">
-            <path d="M 66 150 L 66 52 M 76 150 L 76 52" />
-            <path d="M 66 138 L 76 128 M 76 138 L 66 128 M 66 118 L 76 108 M 76 118 L 66 108
-                     M 66 98 L 76 88 M 76 98 L 66 88 M 66 78 L 76 68 M 76 78 L 66 68" stroke-width="2.5" />
-            <path d="M 52 52 L 150 52" />
-            <path d="M 76 52 L 148 60 M 90 52 L 90 60 M 110 52 L 110 60 M 130 52 L 130 60" stroke-width="2.5" />
-            <rect x="46" y="49" width="10" height="8" rx="1.5" fill="var(--logo-navy)" stroke="none" />
-            <rect x="67" y="44" width="8" height="8" rx="1.5" fill="var(--logo-navy)" stroke="none" />
-          </g>
-
-          <g class="logo-load" stroke="var(--logo-navy)" stroke-width="3" stroke-linecap="round">
-            <path d="M 132 52 L 132 74" />
-            <g fill="var(--logo-navy)" stroke="none">
-              <rect x="118" y="74" width="28" height="4" rx="1" />
-              <rect x="130" y="76" width="4" height="10" />
-              <rect x="118" y="84" width="28" height="4" rx="1" />
-            </g>
-          </g>
-        </svg>
-      </span>
-      <div>
-        <h1>Bob's Constructions</h1>
-        <p>Building Australia's Future — monthly sales &amp; jobs statistics</p>
-      </div>
+      <img class="brand-logo" src="/logo.png" alt="Bob's Constructions — Building Australia's Future"
+           onerror="this.onerror=null; this.src='/logo.svg';" />
+      <p class="brand-tagline">Monthly sales &amp; jobs statistics — Australia-wide</p>
     </div>
     <div class="month-picker">
       <label for="month-select">Month</label>
