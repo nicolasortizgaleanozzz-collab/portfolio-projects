@@ -11,6 +11,7 @@ const MIME = {
   '.css': 'text/css',
   '.js': 'application/javascript',
   '.json': 'application/json',
+  '.svg': 'image/svg+xml',
 };
 
 function sendJson(res, status, data) {
